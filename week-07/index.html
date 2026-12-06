@@ -1,0 +1,28 @@
+<canvas id="art" width="400" height="400" style="background: black"></canvas>
+
+<script>
+let canvas = document.getElementById("art")
+let brush = canvas.getContext("2d")
+let x = 100
+let t = 0
+let y = 100
+let cx = 200
+let cy = 200
+brush.fillStyle = "#59C3C3"
+function draw () {
+    brush.clearRect(0,0, 400, 400)
+    brush.beginPath()
+    // t = t + 0.02
+    x = cx + Math.sin(t) * 100
+    y = cy + Math.cos(t) * 0
+    brush.arc(x, y, 50, 0, Math.PI * 2)
+    brush.fill()
+    requestAnimationFrame(draw)
+}
+draw()
+function onMouse(event) {
+    cx = event.offsetX
+    cy = event.offsetY
+}
+canvas.addEventListener("mousemove", onMouse)
+</script>
