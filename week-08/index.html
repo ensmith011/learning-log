@@ -1,0 +1,35 @@
+<!-- create the circle (color, size coordinates)  --> 
+<canvas id="art" width="400" height="400" style="background: black"></canvas>
+
+<script>
+// create the circle (color, size coordinates)   
+let canvas = document.getElementById("art") 
+let brush = canvas.getContext("2d")
+let x = 100
+let y = 200
+
+function draw() {
+    brush.clearRect(0, 0, 400, 400)
+    brush.fillStyle="#e4200b"
+    brush.beginPath()
+    brush.arc(x, y, 50, 0, Math.PI *2)
+    brush.fill()
+    requestAnimationFrame(draw)
+}
+
+function onMouse(event) {
+    x = event.offsetX
+    y = event.offsetY
+}
+canvas.addEventListener("mousemove", onMouse)
+draw()
+// Create let variables for anything that might be moving ex. x, y, t (time), cx, cy 
+//somewhere needs to be a range, that might be in the circle creation
+//create function to move circle around in a circle
+//create function to have circle track with mouse
+//draw circle
+//execute function?
+
+
+
+</script>
