@@ -2,9 +2,9 @@ Cheat Sheet
 
 Javascript:
 <canvas id="art" width="400" height="400" style="background: black"></canvas>
-let brush = canvas.getContext("2d")
 <script>
 let canvas = document.getElementById("art")
+let brush = canvas.getContext("2d")
 let x = 200
 let y = 200
 function draw() {
