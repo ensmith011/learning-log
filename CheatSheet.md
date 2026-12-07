@@ -2,8 +2,11 @@ Cheat Sheet
 
 Javascript:
 <canvas id="art" width="400" height="400" style="background: black"></canvas>
-<sript>
+let brush = canvas.getContext("2d")
+<script>
 let canvas = document.getElementById("art")
+let x = 200
+let y = 200
 function draw() {
     brush.clearRect(0, 0, 400, 400)
     brush.fillStyle="#e4200b"
@@ -19,6 +22,7 @@ function onMouse(event) {
 }
 canvas.addEventListener("mousemove", onMouse)
 draw()
+</script>
 
 * doing something → ( )
 * setting a value → =
