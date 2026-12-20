@@ -28,3 +28,8 @@ draw()
 * setting a value → =
 
 canvas.addEventListener("mousemove", onMouse)
+
+JavaScript names are case-sensitive: offsetX, not OffsetX."
+
+Quotes: a word the browser already knows ("mousemove", "art", "#e4002b").
+No quotes: a name you made up (onMouse, brush, x)
