@@ -6,7 +6,7 @@ Javascript:
 let canvas = document.getElementById("art")
 let brush = canvas.getContext("2d")
 let x = 200
-let y = 200
+let y = 200 
 function draw() {
     brush.clearRect(0, 0, 400, 400)
     brush.fillStyle="#e4200b"
